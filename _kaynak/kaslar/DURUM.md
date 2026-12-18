@@ -56,6 +56,7 @@ Bunlar işi durdurmaz; varsayılanlarla ilerlenir. Cevap gelince `PROJE.md` 15. 
 - Sınamalar yalnız Chromium'da çalışır. Safari, Firefox, ekran okuyucu ve Apple Pencil denenmedi.
 - Sınama paketlerinin sürümleri `test/package.json` içinde sabittir; araçlar arasında aynı sonucu vermesi için böyle bırakıldı.
 - `derle.py` yazı tipi tanımlarını `araclar/gorme-yolu/index.html`'den, filigranı `araclar/soru-kartlari/index.html`'den okur. O sayfalar değişirse `derle.py --denetle` fark gösterir; yeniden derlemek yeter.
+- `_config.yml` içindeki `exclude` listesi GitHub Pages'in varsayılan listesinin (yalnız `CNAME`) yerine geçer; listeye ekleme yaparken `CNAME` satırını silme. 18 Aralık 2026'da site derlemesi yerelde GitHub Pages'in Jekyll sürümüyle denendi: kural dosyaları ve `_kaynak/` yayın çıktısına girmiyor.
 - 29 Kasım 2026'da `araclar/kaslar/index.html` elle düzenlenmişti; 18 Aralık'ta değişiklik kaynak parçasına taşındı. Aynı şey olursa `derle.py --denetle` yakalar.
 
 ## Günlük
