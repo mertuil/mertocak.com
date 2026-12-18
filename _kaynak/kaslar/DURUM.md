@@ -8,7 +8,7 @@ Kurallar kökteki `AGENTS.md` dosyasında, şartname `PROJE.md` dosyasındadır.
 | | |
 |---|---|
 | Yayındaki sürüm | 0.1.0 (`main`) · https://mertocak.com/araclar/kaslar/ · ana sayfada ve `sitemap.xml`'de |
-| Çalışma dalı | `kaslar-calisma` · yayınlanmayı bekleyen değişiklik: yok |
+| Çalışma dalı | `kaslar-calisma` · yayınlanmayı bekleyen: çalışma düzeni dosyaları ve `index.html`'deki derleme uyarısı yorumu (çekme isteği 2 birleşince: yok) |
 | Biten aşamalar | Aşama 0 (veri: 102 kas, 42 sinir, 19 kural, 26 set), Aşama 1 (motor ve web sürümü), Aşama 4 (site entegrasyonu) |
 | Kalan aşamalar | Aşama 2 (SCORM), Aşama 3 (K5, K8, K9, K11 ve analiz sayfası) |
 | Son çalışan | Claude Code · 18 Aralık 2026 |
@@ -44,11 +44,12 @@ Mert Ocak başka bir iş söylemezse en üsttekinden başla. Biten işi buradan 
 
 Bunlar işi durdurmaz; varsayılanlarla ilerlenir. Cevap gelince `PROJE.md` 15. bölüm güncellenir ve madde buradan silinir.
 
-1. Aşama 1'de şartnameye eklenen dört davranışa onay (istenmeyen kapatılır): "Yeni kaslar" tanışma bölümü; yazılı cevapta ana sinirin kabul edilmesi; "Yaz" sorusunda hareketin eklemle birlikte sorulması; hız eşiğinin web sürümünde de uygulanması.
-2. Aşama 2 için: pilot dersin Moodle'ında "SCORM paketi" etkinliği eklenebiliyor mu, yükleme sınırı kaç MB, pilot dersin dili ne?
-3. Kontrol turunun açılma koşulu: Defter Turu (K11) Aşama 3'te geliyor. O gelene kadar bu şart 0 sayılsın mı (varsayılan), yoksa K11 öne mi alınsın?
-4. iPad'de Apple Pencil ile yazma kutularına yazmayı denemek.
-5. Aşama 3 için: K5'te kullanılacak görseller ve öğrenci adı içermeyen örnek bir Moodle etkileşim raporu (rapor depoya girmez).
+1. **Çalışma düzeni dosyalarının `main`'e alınması:** çekme isteği 2 (https://github.com/mertuil/mertocak.com/pull/2), "merge commit" ile. Sitede görünen bir şey değişmez; `main`'den başlayan araçların kuralları kendiliğinden görmesi içindir. `origin/main`'de `AGENTS.md` varsa bu iş bitmiştir: bu maddeyi ve Özet'teki notu sil.
+2. Aşama 1'de şartnameye eklenen dört davranışa onay (istenmeyen kapatılır): "Yeni kaslar" tanışma bölümü; yazılı cevapta ana sinirin kabul edilmesi; "Yaz" sorusunda hareketin eklemle birlikte sorulması; hız eşiğinin web sürümünde de uygulanması.
+3. Aşama 2 için: pilot dersin Moodle'ında "SCORM paketi" etkinliği eklenebiliyor mu, yükleme sınırı kaç MB, pilot dersin dili ne?
+4. Kontrol turunun açılma koşulu: Defter Turu (K11) Aşama 3'te geliyor. O gelene kadar bu şart 0 sayılsın mı (varsayılan), yoksa K11 öne mi alınsın?
+5. iPad'de Apple Pencil ile yazma kutularına yazmayı denemek.
+6. Aşama 3 için: K5'te kullanılacak görseller ve öğrenci adı içermeyen örnek bir Moodle etkileşim raporu (rapor depoya girmez).
 
 ## Bilinenler ve denenemeyenler
 
