@@ -1,0 +1,18 @@
+{
+  "name": "kaslar-sinama",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kas Öğrenme Simülatörü sınamaları. Yalnız geliştirme içindir; siteye çıkmaz.",
+  "scripts": {
+    "test": "bash hepsi.sh",
+    "test:tam": "bash hepsi.sh tam"
+  },
+  "dependencies": {
+    "axe-core": "4.10.2",
+    "jsqr": "1.4.0",
+    "pngjs": "7.0.0"
+  },
+  "optionalDependencies": {
+    "playwright": "^1.50.0"
+  }
+}

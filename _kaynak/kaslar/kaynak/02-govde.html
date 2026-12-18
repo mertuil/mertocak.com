@@ -1,0 +1,114 @@
+<body>
+<header class="ust">
+  <a class="marka" href="./" id="marka"><span data-l="marka">Kas Öğrenme Simülatörü</span><span class="beta">beta</span></a>
+  <nav aria-label="Ana menü" data-la="a.menu" id="menu">
+    <button type="button" data-git="ana" data-l="menu.calis">Çalış</button>
+    <button type="button" data-git="kagit" data-l="menu.kagit">Çalışma kâğıdı</button>
+    <button type="button" data-git="hakkinda" data-l="menu.hakkinda">Hakkında</button>
+    <span class="dil" role="group" aria-label="Dil / Language">
+      <button type="button" id="dil-tr" aria-pressed="true" lang="tr" aria-label="Türkçe">TR</button>
+      <button type="button" id="dil-en" aria-pressed="false" lang="en" aria-label="English">EN</button>
+    </span>
+  </nav>
+</header>
+
+<main>
+  <noscript><p>Bu araç JavaScript ile çalışır. / This tool needs JavaScript.</p></noscript>
+
+  <!-- ====== Ana ekran ====== -->
+  <section id="e-ana" aria-labelledby="ana-baslik">
+    <h1 class="sayfa-baslik" id="ana-baslik" tabindex="-1" data-l="ana.baslik">Kasları turlarla öğren: origo, insersiyo, sinir, hareket</h1>
+    <p class="ozet-metin" data-l="ana.ozet">Bir set seç ve 10 dakikalık karışık bir tur oyna: kart, dört kutu, kim bu kas, bulmaca, yazma ve hız turu. Yanlış yaptığın bilgiyi tur sonunda kendin düzeltirsin. İlerlemen bu tarayıcıda kalır.</p>
+    <p class="ozet-metin" id="veri-uyari" hidden></p>
+    <div class="ana-izgara">
+      <div>
+        <div class="bolge-sekme" role="group" aria-label="Bölge" data-la="a.bolge" id="bolge-sekme">
+          <button type="button" data-bolge="ust-ekstremite" aria-pressed="true" data-l="bolge.ust">Üst ekstremite</button>
+          <button type="button" data-bolge="alt-ekstremite" aria-pressed="false" data-l="bolge.alt">Alt ekstremite</button>
+        </div>
+        <fieldset class="set-liste" id="set-liste"><legend class="gizli" data-l="ana.setsec">Set seç</legend></fieldset>
+        <div class="eylemler">
+          <button type="button" class="dugme asil" id="basla" data-l="ana.basla">Tura başla</button>
+          <div class="alan">
+            <label for="bicim-sec" data-l="ana.bicim">Oynanış</label>
+            <select id="bicim-sec"></select>
+          </div>
+        </div>
+        <p class="uyari" id="secim-ozet"></p>
+        <p class="uyari hata" id="sec-uyari" role="alert" hidden></p>
+      </div>
+      <section class="yan" aria-label="İlerlemen" data-la="ilerleme.baslik">
+        <div class="kutu harita" id="harita-kutu">
+          <h2 data-l="harita.baslik">Vücut haritası</h2>
+          <div id="harita"></div>
+          <p class="lejant" aria-hidden="true"><span data-l="harita.az">yeni</span><i style="background:var(--h0)"></i><i style="background:var(--h1)"></i><i style="background:var(--h2)"></i><i style="background:var(--h3)"></i><i style="background:var(--h4)"></i><span data-l="harita.cok">usta</span></p>
+        </div>
+        <div class="kutu">
+          <h2 data-l="ilerleme.baslik">İlerlemen</h2>
+          <ul class="sayilar" id="sayilar"></ul>
+          <p class="eylemler sik"><button type="button" class="dugme kucuk" id="sade-btn" aria-pressed="false">Göstergeleri gizle</button><button type="button" class="dugme kucuk" id="sifirla" data-l="ilerleme.sifirla">İlerlemeyi sıfırla</button><span id="sifirla-onay" hidden></span></p>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <!-- ====== Tur ====== -->
+  <section id="e-tur" aria-labelledby="tur-baslik" hidden>
+    <h1 class="gizli" id="tur-baslik" tabindex="-1" data-l="tur.baslik">Tur</h1>
+    <div class="tur-ust">
+      <button type="button" class="dugme kucuk" id="tur-cik" data-l="tur.cik">Turdan çık</button>
+      <div class="adimlar" id="adimlar" aria-hidden="true"></div>
+      <span class="bolum-ad" id="bolum-ad"></span>
+    </div>
+    <article class="soru" id="soru" aria-labelledby="istem"></article>
+    <div class="donus" id="donus" tabindex="-1" role="status" aria-live="polite" hidden></div>
+    <div class="eylemler" id="tur-eylem">
+      <button type="button" class="dugme asil" id="devam" hidden data-l="tur.devam">Devam</button>
+    </div>
+  </section>
+
+  <!-- ====== Tur sonu ====== -->
+  <section id="e-ozet" aria-labelledby="ozet-baslik" hidden>
+    <h1 class="sayfa-baslik" id="ozet-baslik" tabindex="-1" data-l="ozet.baslik">Tur bitti</h1>
+    <p class="ozet-metin" id="ozet-metin"></p>
+    <ul class="ozet-sayilar" id="ozet-sayilar"></ul>
+    <div id="ozet-govde"></div>
+    <div class="eylemler">
+      <button type="button" class="dugme asil" id="yeni-tur" data-l="ozet.yeni">Yeni tur</button>
+      <button type="button" class="dugme" data-git="ana" data-l="ozet.ana">Set seçimine dön</button>
+      <button type="button" class="dugme" data-git="kagit" data-l="menu.kagit">Çalışma kâğıdı</button>
+    </div>
+  </section>
+
+  <!-- ====== Çalışma kâğıdı ====== -->
+  <section id="e-kagit" aria-labelledby="kagit-baslik" hidden>
+    <h1 class="sayfa-baslik" id="kagit-baslik" tabindex="-1" data-l="kagit.baslik">Çalışma kâğıtları</h1>
+    <p class="ozet-metin" data-l="kagit.ozet">Seçtiğin setin boş kas tablosunu ya da bulmacasını A4'e yazdır, elle doldur, sonra cevap anahtarıyla karşılaştır.</p>
+    <div class="kagit-secim">
+      <div class="alan"><label for="kagit-set" data-l="kagit.set">Set</label><select id="kagit-set"></select></div>
+      <div class="alan"><label for="kagit-tur" data-l="kagit.tur">Kâğıt</label>
+        <select id="kagit-tur">
+          <option value="tablo" data-l="kagit.tablo">Boş kas tablosu</option>
+          <option value="anahtar" data-l="kagit.anahtar">Kas tablosu cevap anahtarı</option>
+          <option value="bulmaca" data-l="kagit.bulmaca">Bulmaca ve cevap anahtarı</option>
+        </select></div>
+      <label class="onay" for="kagit-dolu"><input type="checkbox" id="kagit-dolu"> <span data-l="kagit.dolu">Bazı hücreler dolu gelsin</span></label>
+      <button type="button" class="dugme asil" id="yazdir-btn" data-l="kagit.yazdir">Yazdır</button>
+    </div>
+    <div class="onizleme" id="onizleme" role="region" aria-label="Önizleme" data-la="a.onizleme" tabindex="0"></div>
+  </section>
+
+  <!-- ====== Hakkında ====== -->
+  <section id="e-hakkinda" class="duz" aria-labelledby="hakkinda-baslik" hidden>
+    <h1 class="sayfa-baslik" id="hakkinda-baslik" tabindex="-1" data-l="hk.baslik">Simülatör hakkında</h1>
+    <div id="hakkinda-govde"></div>
+  </section>
+
+  <div class="telif">
+    <p id="telif-satir"></p>
+    <p><a href="https://mertocak.com/">mertocak.com</a> · <a href="https://mertocak.com/#araclar" data-l="telif.araclar">Araçlar</a> · <a href="https://atlas.mertocak.com/" data-l="telif.atlas">Baş-Boyun Anatomi Atlası</a></p>
+  </div>
+
+  <div class="yazdir" id="yazdir" aria-hidden="true"></div>
+  <p class="gizli" id="canli" aria-live="polite"></p>
+</main>
