@@ -1,0 +1,10 @@
+# İşletim sistemi artıkları
+.DS_Store
+
+# Sınama paketleri ve çıktıları
+node_modules/
+_kaynak/**/test/cikti/
+_kaynak/**/dist/
+
+# Özel malzeme: ders belgeleri, kaynak kitap, öğrenci verisi, çalışma paketleri. Depoya girmez.
+_ozel/
