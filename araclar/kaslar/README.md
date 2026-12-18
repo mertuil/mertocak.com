@@ -46,6 +46,10 @@ Sonra `http://localhost:8000/araclar/kaslar/` açılır. `?dil=en` İngilizce ar
 
 Kayıtlar Gray's Anatomy'nin 43. baskısı (2026) esas alınarak kendi cümlelerimizle yazıldı; her kayıtta sayfa numarası vardır. Kitaptan metin ya da görsel alınmadı. Kayıtları Mert Ocak onayladı. Abduksiyon evrelerinde klasik öğreti kullanılır.
 
+## Geliştirme
+
+`index.html` elle düzenlenmez; depodaki `_kaynak/kaslar/kaynak/` klasöründeki parçalardan `python3 _kaynak/kaslar/derle.py` ile derlenir. Sınamalar `bash _kaynak/kaslar/test/hepsi.sh` ile çalışır. Çalışma kuralları depo kökündeki `AGENTS.md`, şartname `_kaynak/kaslar/PROJE.md`, güncel durum `_kaynak/kaslar/DURUM.md` dosyasındadır.
+
 ## Lisans
 
 © 2026 Mert Ocak. Tüm hakları saklıdır. Kaynak gösterilerek, ticari olmayan eğitim amaçlı kullanılabilir.

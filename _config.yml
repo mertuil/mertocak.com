@@ -1,0 +1,8 @@
+# GitHub Pages (Jekyll) ayarı. Yalnız siteye çıkmaması gereken dosyaları dışarıda tutar;
+# sitenin görünümünü ya da adreslerini değiştirmez.
+# Yapay zekâ araçlarının yönerge dosyaları depoda durur ama mertocak.com'da yayınlanmaz.
+# Adı "_" ile başlayan klasörler (örneğin _kaynak) zaten yayınlanmaz.
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
+  - GEMINI.md
