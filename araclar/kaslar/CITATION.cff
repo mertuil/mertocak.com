@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Bu eğitim simülatörünü akademik çalışmalarınızda kaynak göstermek için aşağıdaki künyeyi kullanabilirsiniz. Yazılım motoru, 208 kaslık doğrulanmış veritabanı, klinik notlar, hafıza kancaları ve yanılgı dönüşleri © 2026 Doç. Dr. Mert Ocak (tüm hakları saklıdır; ticari olmayan kişisel eğitim amacıyla çevrim içi ücretsiz kullanılabilir)."
+title: "Oyun Tabanlı Kas Öğrenme Simülatörü (Game-Based Muscle Learning Simulator)"
+type: software
+version: "0.2.1"
+date-released: "2026-12-19"
+url: "https://mertocak.com/araclar/kaslar/"
+abstract: "Oyun Tabanlı Kas Öğrenme Simülatörü (OTKÖS), insan vücudundaki tüm temel iskelet kaslarının (4 bölge ve 45 çalışma setinde 208 doğrulanmış kas, 78 sinir, 22 bölme kuralı) origo, insersiyo, sinir ve hareketlerini aktif geri çağırma turlarıyla (Kart, Dört Kutu, Kim Bu Kas?, Kural ve İstisna, Mini Bulmaca, Yazma, Hız Turu, Kendi Hatanı Düzeltme), 5 kutulu Leitner aralıklı tekrarıyla ve karekodlu A4 çalışma kâğıtlarıyla öğreten iki dilli (Türkçe/İngilizce ve Latince TA2) tarayıcı tabanlı eğitim simülatörüdür. Tüm kayıtlar Gray's Anatomy (43. baskı, 2026) esas alınarak özgün klinik korelasyon notları, hafıza kancaları ve hedefli yanılgı dönüşleriyle hazırlanmıştır."
+keywords:
+  - anatomy
+  - myology
+  - skeletal-muscles
+  - medical-education
+  - dental-education
+  - physiotherapy-education
+  - active-recall
+  - spaced-repetition
+  - turkish
+authors:
+  - family-names: "Ocak"
+    given-names: "Mert"
+    orcid: "https://orcid.org/0000-0001-6832-6208"
+    affiliation: "Ankara Üniversitesi, Diş Hekimliği Fakültesi, Temel Tıp Bilimleri Bölümü (Anatomi)"
+    email: "mocak@ankara.edu.tr"
+    website: "https://mertocak.com/"

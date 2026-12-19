@@ -6,8 +6,8 @@ varsayılanlarından önce gelir. Mert Ocak ile Türkçe konuş.
 
 ## 0. Önce: hangi iş?
 
-- **Kas simülatörü işi:** Oturumun ilk sözü `devam` ya da `kaslara devam` ise, ya da iş `araclar/kaslar/` ile ilgiliyse bu dosyanın tamamı geçerlidir.
-- **Başka bir iş** (ana sayfa, yayın listesi, başka bir araç): yalnız 1. bölüm geçerlidir. `kaslar-calisma` dalına geçme, kas simülatörü dosyalarına dokunma.
+- **Kas simülatörü işi (`araclar/kaslar/`):** 19 Aralık 2026 itibarıyla kas simülatörünün bütün kaynak parçaları, doğrulama veritabanı ve sınama takımı **özel (private) `mertuil/kaslar-arsiv` deposuna** taşınmıştır. Kas simülatörü geliştirmesi yalnız `mertuil/kaslar-arsiv` deposunda (ve oradaki `AGENTS.md` kurallarıyla) yapılır; bu açık depoya kaynak dosya veya açık `veri/*.js` **eklenmez**, yalnız özel depodaki `yayinla.py` aracının ürettiği tek-dosya korumalı yayın çıktısı (`araclar/kaslar/index.html`, `README.md`, `CITATION.cff`) aktarılır.
+- **Başka bir iş** (ana sayfa, yayın listesi, başka bir araç): aşağıdaki 1. bölüm geçerlidir. `araclar/kaslar/` dosyalarına dokunma.
 
 ## 1. Her iş için
 
