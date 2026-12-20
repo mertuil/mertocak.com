@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fasiyal Sinir Paralizisi Simülatörü · Mert Ocak</title>
+<meta name="description" content="Nervus facialis’in seyrinde on noktada lezyon oluşturun; yüz felcinin dağılımını, gözyaşı, stapes refleksi, tat ve tükürük bulgularını ve tipik nedenleri görün. Nöroanatomi ve diş hekimliği için etkileşimli eğitim şeması.">
+<meta name="author" content="Mert Ocak">
+<link rel="canonical" href="https://mertocak.com/araclar/fasiyal-sinir/">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<meta name="theme-color" content="#0a0f2c">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mert Ocak">
+<meta property="og:title" content="Fasiyal Sinir Paralizisi Simülatörü">
+<meta property="og:description" content="Nervus facialis’in seyrinde bir lezyon seçin; yüz felcinin dağılımını, gözyaşı, işitme, tat ve tükürük bulgularını ve tipik nedenleri görün.">
+<meta property="og:url" content="https://mertocak.com/araclar/fasiyal-sinir/">
+<meta property="og:image" content="https://mertocak.com/araclar/fasiyal-sinir/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nervus facialis şeması ve sağ periferik fasiyal paralizili hasta yüzü">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../fonts/bricolage-grotesque-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Fasiyal Sinir Paralizisi Simülatörü","description":"Nervus facialis’in seyrindeki on lezyon yerinin yüz felci dağılımını, gözyaşı, stapes refleksi, tat ve tükürük bulgularını ve tipik nedenlerini gösteren etkileşimli şema.","inLanguage":"tr","learningResourceType":"Etkileşimli simülatör","teaches":"Santral ve periferik fasiyal paralizinin lezyon düzeyine göre bulguları","educationalLevel":"Tıp ve diş hekimliği öğrencileri","url":"https://mertocak.com/araclar/fasiyal-sinir/","license":"https://creativecommons.org/licenses/by-sa/4.0/","copyrightYear":2026,"author":{"@type":"Person","name":"Mert Ocak","url":"https://mertocak.com/"}}</script>
+<style>
+/* Yazı tipleri sunucudan sunulur (Google Fonts kullanılmaz). Lisans: SIL OFL 1.1, bkz. ../../fonts/licenses/ */
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:200 800;font-display:swap;src:url(../../fonts/bricolage-grotesque-latin-ext-opsz-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:200 800;font-display:swap;src:url(../../fonts/bricolage-grotesque-latin-opsz-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Atkinson Hyperlegible Next";font-style:normal;font-weight:200 800;font-display:swap;src:url(../../fonts/atkinson-hyperlegible-next-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Atkinson Hyperlegible Next";font-style:normal;font-weight:200 800;font-display:swap;src:url(../../fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Atkinson Hyperlegible Next";font-style:italic;font-weight:200 800;font-display:swap;src:url(../../fonts/atkinson-hyperlegible-next-latin-wght-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Atkinson Hyperlegible Mono";font-style:normal;font-weight:200 800;font-display:swap;src:url(../../fonts/atkinson-hyperlegible-mono-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Atkinson Hyperlegible Mono";font-style:normal;font-weight:200 800;font-display:swap;src:url(../../fonts/atkinson-hyperlegible-mono-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+/* Düzen: traktografi konsolu. Koyu çivit zemin; sol üst köşede sol görme alanının turuncu,
+   sağ üst köşede sağ görme alanının camgöbeği ışığı. Geniş ekranda iki sütun:
+   şema | görme alanları + lezyon bilgisi + lezyon listesi. Bilinçli olarak tek (koyu) tema. */
+:root{
+  color-scheme:dark;
+  --bg:#0a0f2c;
+  --bg-deep:#060920;
+  --panel:#111841;
+  --panel-hi:#172059;
+  --ink:#eef1ff;
+  --muted:#a3acd6;
+  --line:#27316a;
+  --edge:#3a4690;
+  --left:#ffa043;
+  --right:#3cc8ff;
+  --lesion:#ff4f8e;
+  --blind:#04051a;
+  --field:#eef2ff;
+  --meridian:#6b74a8;
+  --sclera:#18225c;
+  --lens:#cdd8ff;
+  --glow-left:rgba(255,160,67,.22);
+  --glow-right:rgba(60,200,255,.20);
+  --grid:rgba(163,172,214,.10);
+  --brain:rgba(124,144,255,.14);
+  --font-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --font-body:"Atkinson Hyperlegible Next","Segoe UI",system-ui,-apple-system,sans-serif;
+  --font-mono:"Atkinson Hyperlegible Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+img{max-width:100%}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{
+  margin:0;
+  color:var(--ink);
+  font:16px/1.5 var(--font-body);
+  background-color:var(--bg);
+  background-image:
+    radial-gradient(56rem 34rem at 0% 0%, var(--glow-left), transparent 65%),
+    radial-gradient(56rem 34rem at 100% 0%, var(--glow-right), transparent 65%),
+    radial-gradient(circle, var(--grid) 1px, transparent 1.6px),
+    linear-gradient(180deg, var(--bg) 0%, var(--bg-deep) 100%);
+  background-size:auto, auto, 24px 24px, auto;
+  background-repeat:no-repeat, no-repeat, repeat, no-repeat;
+  -webkit-font-smoothing:antialiased;
+}
+.page{
+  max-width:1240px;
+  margin:0 auto;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));
+  padding-right:max(16px, env(safe-area-inset-right, 0px));
+  padding-block:max(26px, env(safe-area-inset-top, 0px)) max(32px, env(safe-area-inset-bottom, 0px));
+  display:grid;
+  gap:20px;
+}
+.top{display:grid;gap:8px}
+.crumb{width:fit-content;font:600 .74rem/1.2 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none}
+.crumb:hover{color:var(--ink)}
+.eyebrow{margin:0;font:600 .74rem/1.2 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+h1{margin:0;font-family:var(--font-display);font-weight:800;font-size:clamp(1.75rem, 1.1rem + 2.6vw, 2.85rem);line-height:1.04;letter-spacing:-.022em;text-wrap:balance}
+.lede{margin:0;max-width:64ch;color:var(--muted);font-size:1.02rem}
+
+main{display:grid;gap:16px;grid-template-columns:minmax(0,1fr);align-items:start}
+@media (min-width:920px){ main{grid-template-columns:minmax(0,1fr) minmax(0,1.04fr)} }
+.col{display:grid;gap:16px;align-content:start;min-width:0}
+.card{min-width:0;background:linear-gradient(180deg, var(--panel-hi), var(--panel) 160px);border:1px solid var(--line);border-radius:20px;padding:16px}
+.card h2{margin:0 0 10px;font:600 .72rem/1.2 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+/* şema */
+svg.via{display:block;width:100%;height:auto;touch-action:manipulation;-webkit-user-select:none;user-select:none}
+.fiber{fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.fL{stroke:var(--left)} .fR{stroke:var(--right)}
+.ray{stroke-width:1.8;stroke-dasharray:4 4;opacity:.8}
+.lbl{font:500 11.5px var(--font-body);fill:var(--muted);paint-order:stroke;stroke:var(--panel);stroke-width:4px;stroke-linejoin:round}
+.lbl.ep{font-style:italic}
+.lbl.sm{font-size:10.5px}
+.ttl{font:700 12.5px var(--font-body);fill:var(--ink)}
+.code{font:600 11px var(--font-mono);fill:var(--muted);letter-spacing:.06em}
+.fl{font:600 9.5px var(--font-mono);fill:var(--muted);letter-spacing:.08em}
+.leader{stroke:var(--muted);stroke-width:1;opacity:.55}
+.st-a{stop-color:var(--brain)}
+.st-b{stop-color:var(--brain);stop-opacity:0}
+.hot{cursor:pointer}
+.hot:focus{outline:none}
+.hot .ring{fill:var(--panel);stroke:var(--ink);stroke-width:1.6;transform-box:fill-box;transform-origin:center;transition:transform .15s ease, stroke .15s ease, fill .15s ease}
+.hot text{font:700 11px var(--font-mono);fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.hot:hover .ring,.hot:focus-visible .ring{stroke:var(--lesion);stroke-width:2.6;transform:scale(1.14)}
+.hot.on .ring{fill:var(--lesion);stroke:var(--lesion)}
+.hot.on text{fill:var(--bg-deep)}
+.pulse{fill:none;stroke:var(--lesion);stroke-width:2;opacity:0}
+.hot.on .pulse{animation:pulse 1.5s ease-out infinite}
+@keyframes pulse{0%{r:12px;opacity:.9}100%{r:28px;opacity:0}}
+
+/* görme alanları */
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;text-align:center}
+.fields canvas{display:block;width:100%;max-width:230px;aspect-ratio:1;margin:0 auto}
+.eye{margin-top:6px;font-weight:700;font-size:.98rem}
+.eye span{margin-left:4px;font:600 .8rem var(--font-mono);color:var(--muted)}
+.hf{display:flex;justify-content:space-between;max-width:230px;margin:2px auto 0;padding-inline:6px;font:600 .68rem var(--font-mono);letter-spacing:.1em;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin-top:12px;font-size:.84rem;color:var(--muted)}
+.legend > span{display:inline-flex;align-items:center;gap:7px}
+.sw{flex:none;width:12px;height:12px;border-radius:4px}
+.sw.l{background:var(--left);box-shadow:0 0 10px var(--left)}
+.sw.r{background:var(--right);box-shadow:0 0 10px var(--right)}
+.sw.blind{background:repeating-linear-gradient(135deg, var(--lesion) 0 2px, var(--blind) 2px 6px);box-shadow:0 0 0 1px var(--muted)}
+
+/* lezyon bilgisi */
+.card h2.tag{display:flex;align-items:center;gap:8px;color:var(--lesion)}
+.num{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--lesion);color:var(--bg-deep);font:700 .78rem var(--font-mono);letter-spacing:0}
+.info h3{margin:0;font:800 1.32rem/1.2 var(--font-display);letter-spacing:-.01em;text-wrap:balance}
+.defect{margin:6px 0 14px;font-weight:700;font-size:1.08rem;line-height:1.35;color:var(--lesion)}
+.info dl{margin:0;display:grid;gap:12px}
+.info dt{font:600 .7rem/1.2 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.info dd{margin:3px 0 0;max-width:66ch}
+.empty{margin:0;color:var(--muted)}
+.empty b{color:var(--ink)}
+
+/* lezyon listesi */
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--bg-deep)}
+.seg button{border:0;background:transparent;color:var(--ink);padding:8px 18px;font:inherit;font-size:.92rem;cursor:pointer}
+.seg button.on{background:var(--ink);color:var(--bg-deep);font-weight:700}
+.clear{margin-left:auto;border:0;background:transparent;color:var(--muted);font:inherit;font-size:.9rem;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px 2px}
+.clear:hover{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:8px;max-width:100%;border:1px solid var(--line);background:var(--bg-deep);color:var(--ink);border-radius:999px;padding:5px 13px 5px 5px;font:inherit;font-size:.88rem;line-height:1.25;text-align:left;cursor:pointer;transition:border-color .15s ease, background .15s ease}
+.chip b{flex:none;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--panel-hi);font:700 .76rem var(--font-mono)}
+.chip:hover{border-color:var(--lesion)}
+.chip.on{border-color:var(--lesion);background:var(--lesion);color:var(--bg-deep);font-weight:700}
+.chip.on b{background:var(--bg-deep);color:var(--lesion)}
+button:focus-visible,.crumb:focus-visible,footer a:focus-visible{outline:2px solid var(--right);outline-offset:2px}
+footer{display:grid;gap:4px;color:var(--muted);font-size:.82rem}
+footer p{margin:0}
+footer a{color:inherit;text-underline-offset:3px}
+footer a:hover{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){
+  .hot.on .pulse{animation:none}
+  .hot .ring,.chip{transition:none}
+}
+/* ortak eklemeler */
+:root{--nerve:#ffd75e}
+.sw.n{background:var(--nerve);box-shadow:0 0 10px var(--nerve)}
+.fiber.thin{stroke-width:3}
+.fN{stroke:var(--nerve)}
+.canal{fill:var(--panel-hi);stroke:var(--edge);stroke-width:1.4}
+.organ{fill:none;stroke:var(--edge);stroke-width:1.4;stroke-dasharray:4 4}
+.nuc{fill:var(--panel);stroke:var(--ink);stroke-width:1.4}
+.acts{flex-wrap:wrap;border-radius:16px;margin-bottom:10px}
+.acts button{padding:8px 14px}
+svg.face{display:block;width:100%;max-width:340px;height:auto;margin:0 auto}
+.face-hf{max-width:300px}
+.skin{fill:var(--panel-hi);stroke:var(--muted);stroke-width:2}
+.feat{fill:none;stroke:var(--ink);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.feat.soft{stroke:var(--muted);stroke-width:2}
+.zone{fill:var(--lesion);opacity:.2}
+.sclera{fill:var(--field)}
+.iris{fill:var(--right)}
+.pupil{fill:var(--bg-deep)}
+.mouthin{fill:var(--blind)}
+.teeth{fill:var(--field)}
+.facesum{margin:10px 0 0;text-align:center;color:var(--muted);font-size:.92rem;min-height:1.5em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:0 0 14px}
+.fx{border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--bg-deep)}
+.fx .k{display:block;font:600 .66rem/1.25 var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.fx .v{display:block;margin-top:3px;font-weight:700;font-size:.95rem}
+.fx.bad{border-color:var(--lesion)}
+.fx.bad .v{color:var(--lesion)}
+.fx.mid .v{color:var(--left)}
+.acts button:focus-visible{outline:2px solid var(--right);outline-offset:-2px}
+</style>
+
+</head>
+<body>
+
+<div class="page">
+  <header class="top">
+    <a class="crumb" href="https://mertocak.com/#araclar">← mertocak.com · Araçlar</a>
+    <p class="eyebrow">Nöroanatomi · Etkileşimli şema</p>
+    <h1>Fasiyal Sinir Paralizisi Simülatörü</h1>
+    <p class="lede">Nervus facialis’in seyrindeki numaralı bir noktaya dokunarak lezyon oluşturun. Yüzün hangi bölümünün felç olduğunu, gözyaşı, işitme, tat ve tükürük bulgularını ve tipik nedenleri görün. Hastadan kaşlarını kaldırmasını, gözlerini kapatmasını ve dişlerini göstermesini isteyin.</p>
+  </header>
+
+  <noscript><section class="card"><p class="empty">Bu simülatörün çalışması için JavaScript gerekir.</p></section></noscript>
+
+  <main>
+    <section class="card">
+      <h2>Nervus facialis · önden şematik görünüm</h2>
+      <svg class="via" id="via" viewBox="0 0 430 590" role="group" aria-label="Nervus facialis’in kortekten yüz kaslarına seyrinin önden şematik görünümü. Numaralı noktalar seçilebilir lezyon yerleridir. Hastanın sağı ekranın solundadır."></svg>
+      <div class="legend">
+        <span><span class="sw r"></span>Sağ hemisferden inen lifler</span>
+        <span><span class="sw l"></span>Sol hemisferden inen lifler</span>
+        <span><span class="sw n"></span>Nervus facialis</span>
+        <span>Dallar: T temporal · Z zygomatik · B bukkal · M marginal · C servikal</span>
+      </div>
+    </section>
+
+    <div class="col">
+      <section class="card">
+        <h2>Hastanın yüzü</h2>
+        <div class="seg acts" id="acts" role="group" aria-label="Hastadan istenen hareket">
+          <button type="button" data-a="rest" class="on" aria-pressed="true">Dinlenme</button>
+          <button type="button" data-a="brow" aria-pressed="false">Kaşları kaldır</button>
+          <button type="button" data-a="close" aria-pressed="false">Gözleri sıkıca kapat</button>
+          <button type="button" data-a="smile" aria-pressed="false">Dişleri göster</button>
+        </div>
+        <svg class="face" id="face" viewBox="0 0 300 330" role="img" aria-label="Hastanın yüzü"></svg>
+        <div class="hf face-hf"><span>HASTANIN SAĞI</span><span>HASTANIN SOLU</span></div>
+        <div class="legend">
+          <span><span class="sw blind"></span>Felçli kas bölgesi</span>
+          <span>Hastaya karşıdan bakıyorsunuz</span>
+        </div>
+        <p class="facesum" id="facesum" aria-live="polite"></p>
+      </section>
+
+      <section class="card info" id="info" aria-live="polite"></section>
+
+      <section class="card">
+        <h2>Lezyon yerleri</h2>
+        <div class="controls">
+          <div class="seg" id="seg" role="group" aria-label="Lezyon tarafı">
+            <button type="button" data-s="R" class="on" aria-pressed="true">Sağ</button>
+            <button type="button" data-s="L" aria-pressed="false">Sol</button>
+          </div>
+          <button type="button" class="clear" id="clear">Lezyonu kaldır</button>
+        </div>
+        <div class="chips" id="chips"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>Basitleştirilmiş eğitim şemasıdır; klinik tanı için kullanılmaz.</p>
+    <p>© 2026 <a href="https://mertocak.com/">Doç. Dr. Mert Ocak</a> · Ankara Üniversitesi Diş Hekimliği Fakültesi · <a href="https://atlas.mertocak.com/" target="_blank" rel="noopener">Baş-Boyun Anatomi Atlası ↗</a></p>
+    <p><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.tr" rel="license noopener" target="_blank">CC BY-SA 4.0</a> ile paylaşılır: kaynak göstererek kullanabilir, uyarlayabilir ve aynı lisansla paylaşabilirsiniz. Atıf: Ocak M. (2026). Fasiyal Sinir Paralizisi Simülatörü [web aracı]. https://mertocak.com/araclar/fasiyal-sinir/</p>
+  </footer>
+</div>
+<script>
+// Konum: önden görünüm. Hastanın sağı (R) ekranın solunda. Koordinatlar sağ taraf içindir; sol taraf aynalanır (x → 430 − x).
+const SITES = [
+  {id:'supra',    n:1,  name:'Korteks ve capsula interna (supranükleer)',   pos:[128,118]},
+  {id:'nucleus',  n:2,  name:'Nucleus nervi facialis (pons)',               pos:[172,216]},
+  {id:'mai',      n:3,  name:'Angulus pontocerebellaris, meatus acusticus internus', pos:[120,270]},
+  {id:'geniculi', n:4,  name:'Ganglion geniculi',                           pos:[120,312]},
+  {id:'tympani',  n:5,  name:'Canalis facialis, pars tympanica',            pos:[120,346]},
+  {id:'mastoid',  n:6,  name:'Canalis facialis, pars mastoidea',            pos:[120,394]},
+  {id:'stylo',    n:7,  name:'Foramen stylomastoideum',                     pos:[120,446]},
+  {id:'parotis',  n:8,  name:'Glandula parotidea içinde ana gövde',         pos:[120,492]},
+  {id:'temp',     n:9,  name:'Rami temporales',                             pos:[66,522]},
+  {id:'marg',     n:10, name:'Ramus marginalis mandibulae',                 pos:[142,560]},
+];
+
+function words(side){
+  const R = side === 'R';
+  return { S: R ? 'Sağ' : 'Sol', s: R ? 'sağ' : 'sol', C: R ? 'Sol' : 'Sağ', c: R ? 'sol' : 'sağ' };
+}
+
+// Yüz kas grupları: fr = alın (m. occipitofrontalis, venter frontalis), oc = m. orbicularis oculi,
+// mid = yanak ve ağız köşesi (m. zygomaticus major, m. buccinator, m. orbicularis oris), low = alt dudak (m. depressor labii inferioris, m. depressor anguli oris)
+const OK = {fr:1, oc:1, mid:1, low:1}, ALL0 = {fr:0, oc:0, mid:0, low:0};
+const N = 'Normal', D = 'Azalmış', X = 'Kayıp';
+
+function info(id, side){
+  const w = words(side);
+  switch(id){
+    case 'supra': return {
+      face:'C', st:{fr:1, oc:1, mid:0, low:0},
+      t:`${w.S} gyrus precentralis ya da capsula interna (üst motor nöron)`,
+      d:`${w.C} yüzün alt yarısında felç; alın korunur (santral fasiyal paralizi)`,
+      fx:{gözyaşı:N, stapes:N, tat:N, tükürük:N, kornea:N},
+      c:'İnme (arteria cerebri media sulama alanı, capsula interna’da lakünler), beyin tümörleri, beyin travması.',
+      a:`Çoğunlukla ${w.c} hemiparezi (kol ve bacak), dizartri. Lezyon capsula interna’daysa dil de ${w.c} tarafa sapabilir.`,
+      k:'Nucleus nervi facialis’in alına giden üst bölümü iki hemisferden de lif alır; ağıza giden alt bölümü yalnızca karşı hemisferden. Bu yüzden tek taraflı üst motor nöron lezyonunda alın kırışır, ağız köşesi düşer. Duygusal gülümseme (ekstrapiramidal yollar) istemli gülümsemeden daha iyi korunabilir.'};
+    case 'nucleus': return {
+      face:'S', st:ALL0,
+      t:`${w.S} nucleus nervi facialis (pons tegmentumu)`,
+      d:`${w.S} yüzün tamamında felç (periferik tip)`,
+      fx:{gözyaşı:N, stapes:X, tat:N, tükürük:N, kornea:X},
+      c:'Pons infarktı (arteria basilaris’in arteriae pontis dalları), multipl skleroz plakları, beyin sapı tümörleri; doğuştan Möbius sendromu.',
+      a:`Nucleus nervi abducentis’i saran genu nervi facialis (colliculus facialis) nedeniyle sıklıkla ${w.s} n. abducens felci ya da ${w.s} bakış felci (Foville sendromu). Tractus corticospinalis de etkilenirse ${w.c} hemipleji (Millard-Gubler sendromu).`,
+      k:'Gözyaşı, tat ve tükürük liflerinin çekirdekleri (nucleus salivatorius superior, nucleus tractus solitarii) motor çekirdekten ayrıdır; bu yüzden saf çekirdek lezyonunda bu işlevler genellikle korunur. N. stapedius ise motor çekirdekten çıktığı için stapes refleksi kaybolur.'};
+    case 'mai': return {
+      face:'S', st:ALL0,
+      t:`${w.S} angulus pontocerebellaris ve meatus acusticus internus`,
+      d:`${w.S} yüzün tamamında felç; gözyaşı, tat ve tükürük de azalır`,
+      fx:{gözyaşı:D, stapes:X, tat:D, tükürük:D, kornea:X},
+      c:'Vestibüler schwannom (akustik nörinom), meningiom, epidermoid kist; temporal kemik kırıkları.',
+      a:`${w.S} sensörinöral işitme kaybı, kulak çınlaması ve denge bozukluğu (n. vestibulocochlearis). Büyük tümörler n. trigeminus’a basarak ${w.s} kornea refleksinin duyusal kolunu da bozabilir.`,
+      k:'N. facialis bu düzeyde motor kök ile nervus intermedius’tan oluşur; her iki bileşen de etkilenir. Vestibüler schwannomda ilk bulgu işitme kaybıdır; motor lifler basıya dayanıklı olduğu için yüz felci geç gelir. İşitme kaybı varken hiperakuzi fark edilmeyebilir.'};
+    case 'geniculi': return {
+      face:'S', st:ALL0,
+      t:`${w.S} ganglion geniculi`,
+      d:`${w.S} yüzün tamamında felç; göz kuruluğu, hiperakuzi, tat kaybı`,
+      fx:{gözyaşı:D, stapes:X, tat:D, tükürük:D, kornea:X},
+      c:'Ramsay Hunt sendromu (varisella-zoster reaktivasyonu: kulak kepçesinde ve dış kulak yolunda veziküller, şiddetli kulak ağrısı), temporal kemik kırıkları, Bell paralizisi (ödem çoğunlukla hemen öncesindeki labirentin segmentte, canalis facialis’in en dar yerinde).',
+      a:'Ramsay Hunt sendromunda n. vestibulocochlearis da etkilenebilir: işitme kaybı, vertigo.',
+      k:'N. petrosus major ganglion geniculi’den ayrılır ve ganglion pterygopalatinum yoluyla glandula lacrimalis’e salgı lifi taşır. Schirmer testinde gözyaşı azalmışsa lezyon ganglion geniculi’de ya da daha proksimaldedir.'};
+    case 'tympani': return {
+      face:'S', st:ALL0,
+      t:`${w.S} canalis facialis, pars tympanica (ganglion geniculi ile n. stapedius arası)`,
+      d:`${w.S} yüzün tamamında felç; hiperakuzi ve tat kaybı, gözyaşı normal`,
+      fx:{gözyaşı:N, stapes:X, tat:D, tükürük:D, kornea:X},
+      c:'Akut ve kronik orta kulak iltihabı, kolesteatom, orta kulak cerrahisi (canalis facialis’in kemik duvarı bu bölümde ince ya da açık olabilir), temporal kemik kırıkları.',
+      a:'Altta yatan orta kulak hastalığına bağlı iletim tipi işitme kaybı ve kulak akıntısı.',
+      k:'N. petrosus major bu noktanın proksimalinde kaldığı için gözyaşı normaldir. M. stapedius felç olur: yüksek seslerde stapes refleksi oluşmaz ve sesler rahatsız edici derecede yüksek gelir (hiperakuzi).'};
+    case 'mastoid': return {
+      face:'S', st:ALL0,
+      t:`${w.S} canalis facialis, pars mastoidea (n. stapedius ile chorda tympani arası)`,
+      d:`${w.S} yüzün tamamında felç ve dilin ön üçte ikisinde tat kaybı; gözyaşı ve işitme normal`,
+      fx:{gözyaşı:N, stapes:N, tat:D, tükürük:D, kornea:X},
+      c:'Mastoidit, mastoid cerrahisi, temporal kemik kırıkları, tümörler.',
+      a:'Mastoidit ve cerrahiye ait bulgular.',
+      k:'Chorda tympani foramen stylomastoideum’un hemen üstünde ayrılır; dilin ön üçte ikisinden tat lifleri ve glandula submandibularis ile glandula sublingualis’e salgı lifleri taşır. Lifleri n. lingualis’e katılır.'};
+    case 'stylo': return {
+      face:'S', st:ALL0,
+      t:`${w.S} foramen stylomastoideum`,
+      d:`${w.S} yüzün tamamında saf motor felç; tat, gözyaşı ve işitme normal`,
+      fx:{gözyaşı:N, stapes:N, tat:N, tükürük:N, kornea:X},
+      c:'Doğum travması (forseps; yenidoğanda processus mastoideus gelişmediği için foramen yüzeyeldir), kulak arkası ve yüz yaralanmaları, kulak arkası cerrahisi.',
+      a:'N. auricularis posterior, venter posterior m. digastrici ve m. stylohyoideus dalları da bu düzeyde ayrıldığı için etkilenebilir.',
+      k:'Bütün parasempatik ve tat lifleri bu noktadan önce ayrıldığı için yalnızca yüz kasları felç olur. Klasik “periferik” fasiyal paralizinin en saf örneğidir.'};
+    case 'parotis': return {
+      face:'S', st:ALL0,
+      t:`${w.S} glandula parotidea içinde n. facialis ana gövdesi ve plexus intraparotideus`,
+      d:`${w.S} yüzde felç (gövde etkilenirse tamamı, dallar etkilenirse ilgili bölümler)`,
+      fx:{gözyaşı:N, stapes:N, tat:N, tükürük:N, kornea:X},
+      c:'Glandula parotidea’nın malign tümörleri (benign pleomorfik adenom yüz felci yapmaz; parotis kitlesiyle birlikte yüz felci maligniteyi düşündürür), parotidektomi, yüz yaralanmaları. Diş hekimliğinde: n. alveolaris inferior bloğunda iğne fazla arkaya ilerleyip glandula parotidea’ya girerse anestezik madde n. facialis’i saatler süren geçici felce uğratır.',
+      a:'Glandula parotidea’da kitle; anestezi kaynaklı felçte birkaç saat içinde tam düzelme.',
+      k:'Anestezi kaynaklı felçte hasta gözünü kapatamadığı için anestezi geçene kadar kornea korunmalıdır (göz kapağı bantlanır, nemlendirici damla verilir). Glandula parotidea’nın kendisi n. glossopharyngeus’un ganglion oticum yoluyla gelen lifleriyle salgı yapar; n. facialis yalnızca bezin içinden geçer.'};
+    case 'temp': return {
+      face:'S', st:{fr:0, oc:1, mid:1, low:1},
+      t:`${w.S} rami temporales (frontal dal)`,
+      d:`${w.S} kaş kaldırılamaz, alın kırışmaz; göz kapanır`,
+      fx:{gözyaşı:N, stapes:N, tat:N, tükürük:N, kornea:N},
+      c:'Arcus zygomaticus üzerinde travma ve kırıkların cerrahisi, temporomandibular eklemin preauriküler yaklaşımı, yüz germe ameliyatı, şakak bölgesi yaralanmaları.',
+      a:`${w.S} kaşta düşme (kaş pitozu) ve alında asimetri.`,
+      k:'Rami temporales arcus zygomaticus’un üzerinden, fascia temporoparietalis içinde yüzeyel olarak geçer. Kabaca tragus’un 0,5 cm altından kaşın 1,5 cm üstüne çizilen hat (Pitanguy hattı) boyunca seyreder; bu bölgedeki kesiler bu hatta dikkat eder.'};
+    case 'marg': return {
+      face:'S', st:{fr:1, oc:1, mid:1, low:0},
+      t:`${w.S} ramus marginalis mandibulae`,
+      d:`${w.S} alt dudak aşağı çekilemez; gülümsemede asimetri`,
+      fx:{gözyaşı:N, stapes:N, tat:N, tükürük:N, kornea:N},
+      c:'Submandibüler bölge cerrahisi (glandula submandibularis eksizyonu, boyun diseksiyonu), mandibula ramus ve angulus kırıklarına submandibüler (Risdon) yaklaşım, bu bölgedeki abse drenajları.',
+      a:'Dinlenmede yüz çoğunlukla simetriktir; asimetri dişleri göstermede ya da ağlamada belirginleşir.',
+      k:'Ramus marginalis mandibulae özellikle angulus mandibulae çevresinde mandibulanın alt kenarının altına inebilir ve arteria ile vena facialis’in yüzeyinden geçer. Bu yüzden submandibüler kesiler alt kenarın en az 1,5–2 cm altından yapılır. Ramus colli felcinde de alt dudakta hafif asimetri görülebilir (psödoparalizi); m. platysma kasılarak ayırt edilir.'};
+  }
+}
+
+const FXLABEL = {gözyaşı:'Gözyaşı', stapes:'Stapes refleksi', tat:'Tat · dilin ön 2/3', tükürük:'Tükürük · submandibüler', kornea:'Kornea refleksi · göz kırpma'};
+const FXSHOW = {
+  stapes: v => v === N ? 'Normal' : 'Kayıp · hiperakuzi',
+  kornea: v => v === N ? 'Normal' : 'Lezyon tarafında kırpma yok',
+};
+
+// ---------- şema ----------
+const svgNS = 'http://www.w3.org/2000/svg';
+const M = (x, side) => side === 'L' ? 430 - x : x;
+function mirrorPath(d, side){
+  if(side !== 'L') return d;
+  return d.replace(/(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)/g, (_, x, y) => `${430 - +x},${y}`);
+}
+
+function buildSchema(){
+  const via = document.getElementById('via');
+  let s = `<defs><filter id="glow" filterUnits="userSpaceOnUse" x="-20" y="-20" width="470" height="630">
+      <feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>`;
+  // hemisferler
+  s += `<path d="M211,22 C130,14 34,34 34,104 C34,136 120,150 211,146 Z" fill="var(--brain)" stroke="var(--edge)" stroke-width="1.6" stroke-dasharray="5 6"/>`;
+  s += `<path d="${mirrorPath('M211,22 C130,14 34,34 34,104 C34,136 120,150 211,146 Z','L')}" fill="var(--brain)" stroke="var(--edge)" stroke-width="1.6" stroke-dasharray="5 6"/>`;
+  s += `<text class="ttl" x="70" y="46">Sağ hemisfer</text><text class="ttl" x="360" y="46" text-anchor="end">Sol hemisfer</text>`;
+  s += `<text class="lbl sm" x="215" y="72" text-anchor="middle">Gyrus precentralis</text><text class="lbl sm" x="215" y="85" text-anchor="middle">yüz bölgesi</text>`;
+  // pons
+  s += `<rect x="148" y="184" width="134" height="72" rx="30" fill="var(--panel-hi)" stroke="var(--edge)" stroke-width="1.6"/>`;
+  s += `<text class="lbl" x="142" y="196" text-anchor="end">Pons</text><text class="lbl sm" x="215" y="250" text-anchor="middle">Nucleus n. facialis</text>`;
+  s += `<text class="lbl sm" x="22" y="166">Tractus</text><text class="lbl sm" x="22" y="178">corticonuclearis</text>`;
+  // fasiyal kanal ve parotis
+  ['R','L'].forEach(sd => {
+    s += `<rect class="canal" x="${M(110, sd) - (sd==='L' ? 20 : 0)}" y="296" width="20" height="150" rx="8"/>`;
+    s += `<ellipse class="organ" cx="${M(116, sd)}" cy="494" rx="40" ry="24"/>`;
+  });
+  // kortikonükleer lifler
+  s += `<g filter="url(#glow)">`;
+  const cR = ['M96,86 C120,110 150,122 160,150', 'M160,150 C175,175 190,195 197,201', 'M160,150 C200,170 222,188 232,201', 'M160,150 C200,182 222,204 232,219'];
+  cR.forEach(d => s += `<path class="fiber thin fR" d="${d}"/>`);
+  cR.forEach(d => s += `<path class="fiber thin fL" d="${mirrorPath(d,'L')}"/>`);
+  // periferik sinir
+  ['R','L'].forEach(sd => {
+    const P = d => mirrorPath(d, sd);
+    s += `<path class="fiber fN" d="${P('M190,220 C165,226 138,238 120,262 L120,484')}"/>`;
+    s += `<path class="fiber thin fN" d="${P('M120,312 C100,306 80,300 62,298')}"/>`;
+    s += `<path class="fiber thin fN" d="${P('M120,370 L80,370')}"/>`;
+    s += `<path class="fiber thin fN" d="${P('M120,420 C104,412 94,410 84,410')}"/>`;
+    [[66,522],[86,548],[112,564],[142,560],[168,540]].forEach(([x,y]) => s += `<path class="fiber thin fN" d="${P(`M120,484 L${x},${y}`)}"/>`);
+  });
+  s += `</g>`;
+  // çekirdekler
+  ['R','L'].forEach(sd => {
+    s += `<ellipse class="nuc" cx="${M(198, sd)}" cy="207" rx="10" ry="6"/><ellipse class="nuc" cx="${M(198, sd)}" cy="225" rx="10" ry="6"/>`;
+  });
+  // yan dal etiketleri (her iki tarafta)
+  ['R','L'].forEach(sd => {
+    const a = sd === 'R' ? 'end' : 'start';
+    s += `<text class="lbl sm" x="${M(62, sd)}" y="281" text-anchor="middle">n. petrosus major</text>`;
+    s += `<text class="lbl sm" x="${M(62, sd)}" y="293" text-anchor="middle">→ gl. lacrimalis</text>`;
+    s += `<text class="lbl sm" x="${M(76, sd)}" y="374" text-anchor="${a}">n. stapedius</text>`;
+    s += `<text class="lbl sm" x="${M(80, sd)}" y="406" text-anchor="${a}">chorda</text>`;
+    s += `<text class="lbl sm" x="${M(80, sd)}" y="418" text-anchor="${a}">tympani</text>`;
+    [['T',52,512],['Z',74,560],['B',104,580],['M',152,578],['C',182,548]].forEach(([t,x,y]) => s += `<text class="code" x="${M(x, sd)}" y="${y}" text-anchor="middle">${t}</text>`);
+  });
+  // orta sütun etiketleri
+  const mid = [['Meatus acusticus internus',274],['Ganglion geniculi',316],['Canalis facialis',342,'sm'],['pars tympanica',355,'sm'],['pars mastoidea',398,'sm'],['Foramen stylomastoideum',450],['Glandula parotidea',498]];
+  mid.forEach(([t,y,c]) => s += `<text class="lbl${c ? ' ' + c : ''}" x="215" y="${y}" text-anchor="middle">${t}</text>`);
+  s += `<text class="code" x="8" y="18">SAĞ</text><text class="code" x="422" y="18" text-anchor="end">SOL</text>`;
+  s += `<g id="xmark" hidden pointer-events="none" filter="url(#glow)"><line x1="-9" y1="-9" x2="9" y2="9" stroke="var(--lesion)" stroke-width="4" stroke-linecap="round"/><line x1="9" y1="-9" x2="-9" y2="9" stroke="var(--lesion)" stroke-width="4" stroke-linecap="round"/></g>`;
+  s += `<g id="hots"></g>`;
+  via.innerHTML = s;
+}
+
+// ---------- yüz ----------
+function faceSide(sd, st, act){
+  const dx = sd === 'R' ? -1 : 1, X = v => 150 + dx*v;
+  let o = '';
+  // felçli bölgeler
+  if(!st.fr) o += `<ellipse class="zone" cx="${X(42)}" cy="80" rx="40" ry="26"/>`;
+  if(!st.oc) o += `<ellipse class="zone" cx="${X(42)}" cy="138" rx="32" ry="22"/>`;
+  if(!st.mid) o += `<ellipse class="zone" cx="${X(44)}" cy="198" rx="30" ry="28"/>`;
+  if(!st.low) o += `<ellipse class="zone" cx="${X(22)}" cy="252" rx="24" ry="13"/>`;
+  // kaş
+  const lift = (act === 'brow' && st.fr) ? -12 : (act === 'close' && st.oc) ? 3 : 0;
+  const droop = st.fr ? 0 : 6;
+  o += `<path class="feat" d="M${X(16)},${108 + lift} Q${X(42)},${96 + lift} ${X(68)},${110 + lift + droop}"/>`;
+  if(act === 'brow' && st.fr) [62, 74, 86].forEach(y => o += `<path class="feat soft" d="M${X(14)},${y} Q${X(42)},${y - 6} ${X(70)},${y + 2}"/>`);
+  // göz
+  const ex = X(42), ey = 138;
+  let up = 8, lo = 5, irisY = 0;
+  if(!st.oc){ up = 10; lo = 7; }
+  if(act === 'brow' && st.fr) up += 2;
+  if(act === 'smile' && st.mid) lo -= 2;
+  if(act === 'close'){ if(st.oc){ up = 0; lo = 0; } else { up = 4; lo = 7; irisY = -9; } }
+  if(up + lo === 0){
+    o += `<path class="feat" d="M${ex - 20},${ey} Q${ex},${ey + 5} ${ex + 20},${ey}"/>`;
+    [-6, 0, 6].forEach(k => o += `<path class="feat soft" d="M${ex + dx*24},${ey + k} L${ex + dx*32},${ey + k*1.5}"/>`);
+  } else {
+    const eye = `M${ex - 20},${ey} Q${ex},${ey - 2*up} ${ex + 20},${ey} Q${ex},${ey + 2*lo} ${ex - 20},${ey} Z`;
+    o += `<clipPath id="ec${sd}"><path d="${eye}"/></clipPath>`;
+    o += `<path class="sclera" d="${eye}"/>`;
+    o += `<g clip-path="url(#ec${sd})"><circle class="iris" cx="${ex}" cy="${ey + irisY}" r="8"/><circle class="pupil" cx="${ex}" cy="${ey + irisY}" r="3.4"/></g>`;
+    o += `<path class="feat" d="${eye}"/>`;
+  }
+  // nazolabial oluk
+  const smileOK = act === 'smile' && st.mid;
+  if(st.mid) o += `<path class="feat soft" d="M${X(18)},182 Q${X(smileOK ? 48 : 40)},${smileOK ? 192 : 198} ${X(smileOK ? 44 : 38)},${smileOK ? 224 : 230}"/>`;
+  else o += `<path class="feat soft" opacity=".25" d="M${X(18)},184 Q${X(30)},206 ${X(32)},232"/>`;
+  return o;
+}
+
+function mouth(stR, stL, act){
+  const sm = act === 'smile';
+  const corner = (sd, st) => {
+    const dx = sd === 'R' ? -1 : 1;
+    if(sm) return st.mid ? [150 + dx*40, 222] : [150 + dx*27, 240];
+    return st.mid ? [150 + dx*30, 233] : [150 + dx*29, 240];
+  };
+  const cR = corner('R', stR), cL = corner('L', stL);
+  const ul = sm ? 227 : 231;
+  const anyOpen = sm && (stR.mid || stL.mid || stR.low || stL.low);
+  const lowCtl = st => anyOpen ? (st.low ? 254 : 240) : 238;
+  const ll = anyOpen ? Math.max(lowCtl(stR), lowCtl(stL)) - 6 : 236;
+  const up = `M${cR[0]},${cR[1]} Q${135},${ul - 1} 150,${ul} Q${165},${ul - 1} ${cL[0]},${cL[1]}`;
+  const lo = `Q${165},${lowCtl(stL)} 150,${ll} Q${135},${lowCtl(stR)} ${cR[0]},${cR[1]}`;
+  let o = '';
+  if(anyOpen){
+    o += `<clipPath id="mc"><path d="${up} ${lo} Z"/></clipPath>`;
+    o += `<path class="mouthin" d="${up} ${lo} Z"/>`;
+    o += `<rect class="teeth" clip-path="url(#mc)" x="100" y="${ul - 2}" width="100" height="9"/>`;
+  }
+  o += `<path class="feat" d="${up} ${lo} Z" fill="none"/>`;
+  return o;
+}
+
+function drawFace(st, act){
+  let o = `<path class="skin" d="M150,24 C226,24 258,92 256,160 C254,236 214,306 150,310 C86,306 46,236 44,160 C42,92 74,24 150,24 Z"/>`;
+  o += `<path class="skin" d="M44,140 C30,136 26,168 44,186"/><path class="skin" d="M256,140 C270,136 274,168 256,186"/>`;
+  o += `<line x1="150" y1="30" x2="150" y2="304" stroke="var(--meridian)" stroke-width="1" stroke-dasharray="3 6"/>`;
+  o += faceSide('R', st.R, act) + faceSide('L', st.L, act);
+  o += `<path class="feat soft" d="M145,142 L140,182 Q150,192 160,182 L155,142"/><path class="feat soft" d="M138,186 Q150,196 162,186"/>`;
+  o += mouth(st.R, st.L, act);
+  document.getElementById('face').innerHTML = o;
+}
+
+const ACTTXT = {
+  rest:{ok:'Dinlenmede yüz simetrik.', bad:'Dinlenmede felçli tarafta nazolabial oluk silik, ağız köşesi düşük.'},
+  brow:{ok:'İki taraf da kaşını kaldırıyor, alın kırışıyor.', bad:'Felçli tarafta kaş kalkmıyor, alın kırışmıyor.'},
+  close:{ok:'İki göz de sıkıca kapanıyor.', bad:'Felçli tarafta göz kapanmıyor; göz küresi yukarı dönüyor (Bell fenomeni).'},
+  smile:{ok:'Gülümseme simetrik.', bad:'Ağız sağlam tarafa çekiliyor; felçli tarafta ağız köşesi kalkmıyor.'},
+};
+
+// ---------- durum ----------
+let lesion = null, chipSide = 'R', action = 'rest';
+const hotEls = {};
+
+function faceState(l){
+  const st = {R:{...OK}, L:{...OK}};
+  if(!l) return st;
+  const i = info(l.id, l.side);
+  const fs = i.face === 'C' ? (l.side === 'R' ? 'L' : 'R') : l.side;
+  st[fs] = {...i.st};
+  return st;
+}
+
+function faceSummary(st){
+  const bad = sd => {
+    const s = st[sd];
+    if(action === 'brow') return !s.fr;
+    if(action === 'close') return !s.oc;
+    if(action === 'smile') return !s.mid || !s.low;
+    return !s.mid;
+  };
+  if(action === 'smile' && (!st.R.low || !st.L.low) && st.R.mid && st.L.mid)
+    return 'Felçli tarafta alt dudak aşağı inmiyor; dişler o tarafta görünmüyor.';
+  if(action === 'rest' && (!st.R.fr || !st.L.fr) && st.R.mid && st.L.mid)
+    return 'Dinlenmede felçli tarafta kaş hafifçe düşük, alın düz.';
+  if(action === 'rest' && (!st.R.low || !st.L.low) && st.R.mid && st.L.mid)
+    return 'Dinlenmede yüz simetrik görünebilir; dişleri göstermesini isteyin.';
+  return (bad('R') || bad('L')) ? ACTTXT[action].bad : ACTTXT[action].ok;
+}
+
+function posFor(site, side){ const [x, y] = site.pos; return [M(x, side), y]; }
+function lowerFirst(s){ return s.charAt(0).toLocaleLowerCase('tr') + s.slice(1); }
+function siteLabel(s, side){ return `${side === 'R' ? 'Sağ' : 'Sol'} ${lowerFirst(s.name)}`; }
+
+function buildHots(){
+  const hots = document.getElementById('hots');
+  SITES.forEach(s => ['R','L'].forEach(side => {
+    const [x, y] = posFor(s, side);
+    const label = `${s.n}. ${siteLabel(s, side)}`;
+    const g = document.createElementNS(svgNS, 'g');
+    g.setAttribute('class', 'hot');
+    g.setAttribute('transform', `translate(${x},${y})`);
+    g.setAttribute('role', 'button');
+    g.setAttribute('tabindex', '0');
+    g.setAttribute('aria-label', label);
+    g.innerHTML = `<title>${label}</title><circle class="pulse" r="12"/><circle class="ring" r="12"/><text>${s.n}</text>`;
+    const act = () => setLesion({id: s.id, side});
+    g.addEventListener('click', act);
+    g.addEventListener('keydown', e => { if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); act(); } });
+    hots.appendChild(g);
+    hotEls[s.id + side] = g;
+  }));
+}
+
+function syncSeg(){
+  document.querySelectorAll('#seg button').forEach(b => {
+    const on = b.dataset.s === chipSide;
+    b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+}
+function syncActs(){
+  document.querySelectorAll('#acts button').forEach(b => {
+    const on = b.dataset.a === action;
+    b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+}
+
+function renderChips(){
+  const box = document.getElementById('chips');
+  const focusedId = document.activeElement && document.activeElement.id;
+  box.innerHTML = '';
+  SITES.forEach(s => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'chip'; b.id = 'chip-' + s.id;
+    const on = !!lesion && lesion.id === s.id && lesion.side === chipSide;
+    b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    b.innerHTML = `<b>${s.n}</b>${s.name}`;
+    b.addEventListener('click', () => setLesion({id: s.id, side: chipSide}));
+    box.appendChild(b);
+  });
+  if(focusedId && focusedId.startsWith('chip-')){ const el = document.getElementById(focusedId); if(el) el.focus(); }
+}
+
+function renderFace(){
+  const st = faceState(lesion);
+  drawFace(st, action);
+  document.getElementById('facesum').textContent = faceSummary(st);
+}
+
+function setLesion(l){
+  lesion = l;
+  Object.values(hotEls).forEach(g => g.classList.remove('on'));
+  const xm = document.getElementById('xmark'), box = document.getElementById('info');
+  if(l){
+    const s = SITES.find(x => x.id === l.id), g = hotEls[l.id + l.side];
+    const hadFocus = document.activeElement === g;
+    g.classList.add('on'); document.getElementById('hots').appendChild(g); if(hadFocus) g.focus();
+    const [x, y] = posFor(s, l.side), dx = l.side === 'L' ? -17 : 17;
+    xm.setAttribute('transform', `translate(${x + dx},${y - 15}) scale(.6)`); xm.removeAttribute('hidden');
+    if(chipSide !== l.side){ chipSide = l.side; syncSeg(); }
+    const i = info(l.id, l.side);
+    const cells = Object.keys(FXLABEL).map(k => {
+      const v = i.fx[k], cls = v === N ? '' : v === D ? 'mid' : 'bad';
+      const txt = FXSHOW[k] ? FXSHOW[k](v) : v;
+      return `<div class="fx ${cls}"><span class="k">${FXLABEL[k]}</span><span class="v">${txt}</span></div>`;
+    }).join('');
+    box.innerHTML =
+      `<h2 class="tag"><span class="num">${s.n}</span>Seçili lezyon</h2>
+       <h3>${i.t}</h3>
+       <p class="defect">${i.d}</p>
+       <div class="grid">${cells}</div>
+       <dl>
+         <div><dt>Tipik nedenler</dt><dd>${i.c}</dd></div>
+         <div><dt>Eşlik edebilecek bulgular</dt><dd>${i.a}</dd></div>
+         <div><dt>Akılda tutun</dt><dd>${i.k}</dd></div>
+       </dl>`;
+  } else {
+    xm.setAttribute('hidden', '');
+    box.innerHTML = `<h2>Seçili lezyon</h2><p class="empty">Henüz lezyon yok. Şemadaki numaralı bir noktaya ya da aşağıdaki listeden bir lezyon yerine dokunun. Örneğin <b>1</b> ile <b>7</b> numarayı karşılaştırın: biri alnı korur, öbürü korumaz.</p>`;
+  }
+  renderFace(); renderChips();
+}
+
+buildSchema(); buildHots();
+document.querySelectorAll('#seg button').forEach(b => b.addEventListener('click', () => { chipSide = b.dataset.s; syncSeg(); renderChips(); }));
+document.querySelectorAll('#acts button').forEach(b => b.addEventListener('click', () => { action = b.dataset.a; syncActs(); renderFace(); }));
+document.getElementById('clear').addEventListener('click', () => setLesion(null));
+
+// Örnek olarak klasik bir tabloyla açılır: sağ foramen stylomastoideum lezyonu
+setLesion({id: 'stylo', side: 'R'});
+</script>
+
+</body>
+</html>
